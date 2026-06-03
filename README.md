@@ -112,7 +112,6 @@ Customer-Segmentation-Dashboard/
 - Recommendation Engine
 - Database Integration
 
----
 
 ## 👩‍💻 Developed By
 
